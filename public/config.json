@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    { "id": "A", "x": 200, "y": 150, "label": "Node A" },
+    { "id": "B", "x": 500, "y": 100, "label": "Node B" },
+    { "id": "C", "x": 700, "y": 250, "label": "Node C" },
+    { "id": "D", "x": 500, "y": 400, "label": "Node D" },
+    { "id": "E", "x": 200, "y": 350, "label": "Node E" }
+  ],
+  "connections": [
+    { "from": "A", "to": "B" },
+    { "from": "B", "to": "C" },
+    { "from": "C", "to": "D" },
+    { "from": "D", "to": "E" },
+    { "from": "E", "to": "A" },
+    { "from": "A", "to": "C" },
+    { "from": "B", "to": "D" }
+  ],
+  "traffic": {
+    "route": ["A", "B", "D", "C"],
+    "spawnInterval": 50,
+    "speed": 0.01,
+    "volumeMin": 1,
+    "volumeMax": 6
+  }
+}
